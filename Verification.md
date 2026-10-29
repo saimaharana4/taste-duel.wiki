@@ -15,7 +15,7 @@ Tests exercise actual PostgreSQL constraints/RLS, concurrent/idempotent mutation
 
 ## Still unproven
 
-There are **zero observed human participants**. The [consent-based playtest protocol](https://github.com/saimaharana4/taste-duel/blob/main/ai/playtest-protocol.md) measures clarity, unexpected connections, exploration interest, saves, completion and challenge value with real denominators. Agents, fixtures and successful API calls are not human playtesting.
+No structured, consent-based human playtest results have been recorded; discovery value remains unmeasured. The [consent-based playtest protocol](https://github.com/saimaharana4/taste-duel/blob/main/ai/playtest-protocol.md) measures clarity, unexpected connections, exploration interest, saves, completion and challenge value with real denominators. Agents, fixtures and successful API calls are not human playtesting.
 
 Native screen-reader/zoom testing, managed Cloud SQL backup restore and notification delivery remain unrehearsed. Physical cleanup is manual. The logical restore establishes only its recorded scoped test. Automated axe checks do not replace human accessibility evaluation.
 
