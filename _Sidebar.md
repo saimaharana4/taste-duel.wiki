@@ -1,9 +1,12 @@
-[Taste Duel](Home)
+**Taste Duel**
 
-- [Playing](Playing)
+- [Home](Home)
+- [How Taste Duel Works](How-Taste-Duel-Works)
+- [Why Qloo + Why Agentic](Why-Qloo-and-Why-Agentic)
 - [Architecture](Architecture)
-- [Security](Security)
-- [Operations](Operations)
-- [Verification](Verification)
+- [Friend Challenges & Discovery](Friend-Challenges-and-Discovery)
+- [Security & Privacy](Security-and-Privacy)
+- [Verification & Limitations](Verification-and-Limitations)
+- [History & Release Notes](History-and-Release-Notes)
 
-[Play the app](https://tasteduel-web-902056825143.asia-south1.run.app)
+[Play Taste Duel ↗](https://tasteduel-web-902056825143.asia-south1.run.app/)
