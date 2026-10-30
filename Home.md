@@ -1,6 +1,6 @@
 # Taste Duel
 
-<p align="center"><img src="https://raw.githubusercontent.com/saimaharana4/taste-duel/main/src/guide/assets/hero.png" alt="Taste Duel - one favourite, five duels, cultural discovery powered by Qloo" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/saimaharana4/taste-duel/assets/visuals/home.png" alt="From one favourite to five Qloo-backed predictions, then an optional saved discovery or frozen friend challenge; the server owns answers and scores." width="100%"></p>
 
 **One favourite. Five duels. Your move.**
 

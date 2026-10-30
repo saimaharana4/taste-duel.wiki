@@ -2,6 +2,8 @@
 
 Taste Duel uses guest sessions rather than accounts. Nicknames are labels, not login identities; duplicate names do not merge sessions. A nickname is visible to people who receive the relevant invitation or shared result, so choose one you are comfortable sharing.
 
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/saimaharana4/taste-duel/assets/visuals/security-privacy.png" alt="Guest cookie, public web, IAM-private API, and PostgreSQL ownership boundaries; expiry blocks access before bounded cleanup and backups follow separate retention." width="100%"></p>
+
 - Session credentials use host-scoped, secure, HttpOnly cookies. Requests are subject to origin and ownership checks.
 - The web service forwards permitted requests to an IAM-private API. Provider and database secrets stay server-side.
 - PostgreSQL row-level security and transaction ownership help isolate guest data. Playable responses do not reveal answers or future rounds before acceptance.

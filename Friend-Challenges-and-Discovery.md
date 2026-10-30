@@ -1,5 +1,7 @@
 # Friend Challenges & Discovery
 
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/saimaharana4/taste-duel/assets/visuals/friend-challenges.png" alt="A creator freezes five delivered comparisons; a friend plays the same rounds in the same order and sides with a separate guest session, independent score, and shared verdict." width="100%"></p>
+
 ## Poke a friend
 
 Finish a solo game and choose **Poke a friend**. Share the invitation using the device's share sheet where supported, or use the clipboard and manual-copy options. The available destinations depend on the device, browser and installed apps.

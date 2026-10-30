@@ -1,5 +1,7 @@
 # Why Qloo + Why Agentic
 
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/saimaharana4/taste-duel/assets/visuals/why-qloo-agentic.png" alt="Qloo supplies ranking evidence, the bounded Vertex AI curator selects a supported strategy, and deterministic rules validate rounds and control answers and scores." width="100%"></p>
+
 ## Why Qloo?
 
 Familiar favourites can lead to unfamiliar connections. Qloo supplies request-specific cultural ranking evidence across music and film, grounding each question in a ranking for the selected favourite. Players predict that ordering; the game does not claim the ranking proves what any individual should like.

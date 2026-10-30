@@ -2,17 +2,7 @@
 
 Taste Duel combines a public web experience with an authoritative API and guest-scoped storage. The curator runs inside the application; it does not require a separate agent service.
 
-```mermaid
-flowchart LR
-    Player[Player] --> Web[Next.js web]
-    Web -->|same-origin gateway| API[FastAPI]
-    API --> DB[(PostgreSQL)]
-    API --> Curator[Bounded Vertex AI curator]
-    Curator --> Tools[Typed Qloo tools]
-    Tools --> Qloo[Qloo search and ranking]
-    Curator --> Validator[Deterministic pool validation]
-    Validator --> DB
-```
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/saimaharana4/taste-duel/assets/visuals/architecture.png" alt="Browser to public Next.js gateway to IAM-private FastAPI and guest-scoped PostgreSQL; bounded Vertex curation uses typed Qloo evidence, then deterministic validation freezes play and replay." width="100%"></p>
 
 | Component | Role |
 | --- | --- |
