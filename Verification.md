@@ -1,32 +1,21 @@
 # Verification and evidence boundaries
 
-The [release record](https://github.com/saimaharana4/taste-duel/blob/main/infra/migration/production-release-execution-2026-10-28.md) distinguishes genuine sealed solo generation from later unauthenticated public fixed replay. Recorded checks cover Qloo ranking, Vertex tool use, five rounds, discovery saving, response-loss recovery, exact isolated replay, keyboard/reduced motion, mobile reflow, original-art OG and full axe scans.
+## Current production refresh — 30 October 2026
 
-The four-seed [quality matrix](https://github.com/saimaharana4/taste-duel/blob/main/ai/round-quality-validation.md) checked two artist-to-film and two film-to-artist paths, each with ten distinct contestants. This is sampled technical coverage, not universal coverage or a measured surprise rate. Difficulty bands are engineering heuristics.
+Application source `935bd8b2b906fb9275822526faa096023c2cedcb` passed [source CI run 41064808398](https://github.com/saimaharana4/taste-duel/actions/runs/41064808398) and is serving at 100% on web revision `tasteduel-web-00016-tf8` and private API revision `tasteduel-api-00018-75l`. The canonical origin is [tasteduel-web-902056825143.asia-south1.run.app](https://tasteduel-web-902056825143.asia-south1.run.app/).
 
-Tests exercise actual PostgreSQL constraints/RLS, concurrent/idempotent mutations, DTO secrecy, provider failures, contract drift and browser interactions. CI uses synthetic contracts without event keys. The current deployed application source is `99c23fc8824e8588af4e4c794e7683607e18e53c`, with [successful source CI 40843484745](https://github.com/saimaharana4/taste-duel/actions/runs/40843484745). The [earlier release CI](https://github.com/saimaharana4/taste-duel/actions/runs/40696917534) remains historical evidence for its own source.
+The post-promotion fresh-browser check confirmed the nickname-entry screen, successful guest-session creation and homepage response. The favicon endpoint also returned successfully. This limited smoke check did not replay all five rounds or a friend challenge after the image refresh. The user's separate earlier confirmation that friend replay worked and the detailed feature-release checks remain tied to the earlier immutable feature release; see the [dated production record](https://github.com/saimaharana4/taste-duel/blob/main/infra/migration/named-challenges-release-2026-10-30.md).
 
-## Current release verification — 29 October 2026
+The application refresh changed the two service images/revisions only. Schema `td0014`, SQL, IAM, secret grants, cleanup schedule and backup policy were unchanged. The alternate generated Cloud Run hostname is not an approved session origin and can fail during session creation; use the canonical regional URL above.
 
-The candidate passed genuine Qloo/Vertex five-round play, accepted-response recovery and exact friend replay. Generation-failure/retry scenarios were tested with synthetic contracts; they do not establish the cause of the original reported 503, which remains unconfirmed.
+## Feature-release evidence
 
-After traffic-only promotion, both `hfs-99c23fc` revisions receive 100% traffic. Canonical web/readiness, API-private rejection and canonical-only origins were verified; no preview tags remain. The final refreshed plan contained 79 no-op resources. Published image indexes were matched to actual Linux/amd64 runtime child digests.
+The named-challenge release record documents genuine Qloo/Vertex five-round play, isolated fixed replay, shared verdict, discovery save, session recovery, revocation and privacy checks, each within that release's recorded scope. It also records physical deletion of expired sessions, challenges, games and dependent rows, and a successful scheduled cleanup dispatch. These results are not recast as new tests of the later image refresh.
 
-A later unauthenticated public replay attempt did not complete because its source challenge expired during the interruption. This is not recorded as a fresh public five-round pass. No second game was generated and no provider evidence expiry was extended. Earlier public replay and recovery results below retain their original source/time boundaries.
-
-## Historical measured samples
-
-- One correlated cold web request: 3,361.83 ms server latency and 7,525.77 ms navigation-to-enabled-search. This is not field p75/LCP or a fully cold two-service benchmark.
-- Ten warm answer-handler samples: 215.25–297.53 ms, no provider calls. This does not establish a load-tested p95.
-- Monitoring: 18/18 successful points across three locations. A bounded 29-log-entry window contained four safe request errors and one admission snapshot, with no detected malformed event, credential/answer pattern or retained new request-URL log.
-- Compatible rollback/return preserved all 14 inspected owner-scoped history-table hashes and original provider counters. Normal expiry was enforced; expired evidence was never extended to replay.
+Earlier quality samples and performance measurements are bounded technical samples, not universal coverage, field p75/LCP, or a load-tested p95. CI uses synthetic provider contracts and does not establish human discovery value.
 
 ## Still unproven
 
-No structured, consent-based human playtest results have been recorded; discovery value remains unmeasured. The [consent-based playtest protocol](https://github.com/saimaharana4/taste-duel/blob/main/ai/playtest-protocol.md) measures clarity, unexpected connections, exploration interest, saves, completion and challenge value with real denominators. Agents, fixtures and successful API calls are not human playtesting.
+No structured, consent-based human playtest results have been recorded; discovery value remains unmeasured. Native screen-reader/zoom testing, managed Cloud SQL backup restore and external notification delivery remain unrehearsed. Automated axe checks do not replace human accessibility evaluation. Forecasted cost is not actual billing.
 
-Native screen-reader/zoom testing, managed Cloud SQL backup restore and notification delivery remain unrehearsed. Physical cleanup is manual. The logical restore establishes only its recorded scoped test. Automated axe checks do not replace human accessibility evaluation.
-
-Natural live corrective-agent value is not established merely by a tool call and a valid pool. Correction/veto/failure paths are contract-tested; do not present synthetic corrections as live autonomous improvement or human discovery.
-
-An LLM-only baseline can suggest familiar connections and plausible explanations. Taste Duel instead freezes the ordering actually returned for a specific Qloo request, validates comparisons and replays exact answers. Removing Qloo removes that grounding. The curator contributes bounded strategy choice; deterministic services prevent invented winners. This is a conceptual distinction, not a controlled performance experiment.
+An LLM-only baseline can suggest familiar connections and plausible explanations. Taste Duel freezes the ordering returned for a specific Qloo request, validates comparisons and replays those exact answers. The curator contributes bounded strategy choice; deterministic services retain authority over winners. This is a design distinction, not a controlled performance experiment.

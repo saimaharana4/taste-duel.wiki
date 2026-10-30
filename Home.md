@@ -1,23 +1,27 @@
-# Taste Duel documentation
+# Taste Duel
 
-[Play Taste Duel](https://tasteduel-web-902056825143.asia-south1.run.app) or start with [Playing](Playing).
+[Play Taste Duel](https://tasteduel-web-902056825143.asia-south1.run.app/), read the [Devpost project overview](https://devpost.com/software/taste-duel), or start with [Playing](Playing).
 
-Taste Duel turns Qloo’s request-specific cultural ranking into a five-round prediction game. Qloo supplies the evidence, a bounded Vertex curator constructs the journey, and deterministic services control the answers. Prediction correctness is game performance; only the selected favourite and explicitly saved discoveries are user-selected signals.
+One favourite. Five duels. Your move. Taste Duel turns Qloo's cultural rankings into a prediction game: choose a music artist or film, predict which of two cultural connections Qloo ranked higher, reveal the evidence, and save something worth exploring. Then poke a friend with the same five frozen comparisons and see how your predictions stack up.
 
-## Current release — 29 October 2026
+Qloo supplies request-specific ranking evidence. A bounded Vertex AI curator helps construct a supported journey; deterministic services retain authority over eligible rounds, answers, scoring and replay. A score measures prediction performance, not who has better taste.
 
-Application source `99c23fc8824e8588af4e4c794e7683607e18e53c` is deployed on `tasteduel-web-hfs-99c23fc` and `tasteduel-api-hfs-99c23fc`, each at 100% traffic. The API remains IAM-private; preview tags and temporary origins are removed. [Successful source CI](https://github.com/saimaharana4/taste-duel/actions/runs/40843484745).
+## Current production release — 30 October 2026
 
-The candidate completed genuine Qloo/Vertex five-round play and exact friend replay before promotion. A later public replay attempt could not complete because that challenge had expired; no second game was generated to replace its evidence. The original reported 503 cause remains unconfirmed. The final refreshed infrastructure plan showed all 79 resources unchanged. [Release details and limits](Operations).
+The public web app is [live here](https://tasteduel-web-902056825143.asia-south1.run.app/). This regional URL is the canonical origin for session creation and shared links. The alternate generated Cloud Run hostname is not configured as an app origin and can fail when starting a session.
+
+Web and private API are serving source `935bd8b2b906fb9275822526faa096023c2cedcb` at 100% traffic (`tasteduel-web-00016-tf8` and `tasteduel-api-00018-75l`). [Application image CI passed](https://github.com/saimaharana4/taste-duel/actions/runs/41064808398). This refresh changed the two service images/revisions; it did not change schema, IAM, SQL, cleanup scheduling or secret grants. The existing named-challenge schema is `td0014`.
+
+After promotion, a fresh-browser check confirmed the nickname entry, successful guest-session creation and homepage response on the canonical origin. Earlier feature-release play and friend-replay evidence is documented in the [dated release record](https://github.com/saimaharana4/taste-duel/blob/main/infra/migration/named-challenges-release-2026-10-30.md); it is not a claim that a full game was replayed after this image refresh. [Operations](Operations) and [Verification](Verification) distinguish those checks and evidence boundaries.
 
 | Guide | Purpose |
 |---|---|
-| [Playing](Playing) | The question, reveals, discoveries and fixed friend replay |
-| [Architecture](Architecture) | Modules, contracts, generation and authoritative transactions |
+| [Playing](Playing) | Nicknames, solo rounds, discoveries and friend challenges |
+| [Architecture](Architecture) | Modules, contracts, curation and authoritative gameplay |
 | [Security](Security) | Secrets, privacy, answer isolation and source rights |
-| [Operations](Operations) | Local setup, immutable release and recovery boundaries |
-| [Verification](Verification) | Actual checks, sample limitations and pending human validation |
+| [Operations](Operations) | Production identity, cleanup, release and recovery |
+| [Verification](Verification) | Checks performed and limits of the evidence |
 
 The source is MIT licensed; font notices remain separate. [Asset rights](https://github.com/saimaharana4/taste-duel/blob/main/third_party/README.md).
 
-These guides describe the product and maintained runtime. Dated audit and migration records retain their original evidence boundaries. Source fixes awaiting publication are not treated as deployed functionality.
+These guides describe the maintained product and runtime. Dated audit and migration records retain their original evidence boundaries.
